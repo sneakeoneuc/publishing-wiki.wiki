@@ -8,27 +8,27 @@
     - Code Blocks
     - Organizing Pages
 
-## Development & Tools
+# Development & Tools
 
 - Environment Setup
     - Polyglot Notebook
     - Azure VM Deployment
 
-## Projects
+# Projects
 
 - Snapshots/Restore Project
     - Scouts Canada
     - Skyline
     - Anderson
 
-## Company Policies
+# Company Policies
 
 - Benefits
     - Health Savings Account (HSA)
 - Vacation Policy
     - Morale Events
 
-## Tags Available
+# Tags Available
 
 - Azure
 - Company Updates

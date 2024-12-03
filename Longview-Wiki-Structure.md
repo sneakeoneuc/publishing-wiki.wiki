@@ -1,5 +1,3 @@
-# Longview Wiki Structure
-
 ## Getting Started
 
 - The Basics

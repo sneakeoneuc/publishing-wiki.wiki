@@ -1,4 +1,4 @@
-## Getting Started
+# Getting Started
 
 - The Basics
     - Create a Page

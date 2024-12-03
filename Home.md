@@ -1,9 +1,42 @@
-The Stargazers are members of the _Intergalactic Alliance_ paving the way for peace and benevolence among all species. They are known for their enthusiasm for science, for their love of fun, and their dedication to education.
+# Longview Wiki Structure
 
-# Communication
+## Getting Started
 
-Stargazers are fluent in **JavaScript**, so once you connect to their network, simply type in a message into their console.
+- The Basics
+    - Create a Page
+    - Headings
+    - Toggle Lists
+    - Callout Blocks
+    - Code Blocks
+    - Organizing Pages
 
-```js
-console.log("Take me to your leader");
-```
+## Development & Tools
+
+- Environment Setup
+    - Polyglot Notebook
+    - Azure VM Deployment
+
+## Projects
+
+- Snapshots/Restore Project
+    - Scouts Canada
+    - Skyline
+    - Anderson
+
+## Company Policies
+
+- Benefits
+    - Health Savings Account (HSA)
+- Vacation Policy
+    - Morale Events
+
+## Tags Available
+
+- Azure
+- Company Updates
+- Policies
+- Vision
+- Problems
+- Polyglot
+- HSA
+- Docker
